@@ -1,0 +1,20 @@
+# Kafka
+confluent-*/
+kafka-data/
+
+# IDE
+.idea/
+
+# Environment
+.venv/
+
+# logs
+logs/
+
+# Spark
+checkpoint/
+
+# Python
+*.pkl
+__pycache__/
+*.egg-info/

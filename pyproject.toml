@@ -1,0 +1,21 @@
+[project]
+name = "InventoryPulse"
+version = "0.1.0"
+dependencies = [
+    "pip>=25.2",
+    "confluent-kafka>=2.11.1",
+    "pyspark>=4.0.1",
+    "py4j>=0.10.9.9",
+    "psycopg2-binary>=2.9.10",
+    "asyncpg>=0.30.0",
+    "aiosmtpd>=1.4.6",
+    "pandas>=2.3.3"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[project.scripts]
+inventory_mgr = "inventory_mgr.inventory_mgr:main"
+inventory_updater = "inventory_mgr.inventory_updater:main"
+inventory_monitor = "inventory_mgr.inventory_monitor:main"
